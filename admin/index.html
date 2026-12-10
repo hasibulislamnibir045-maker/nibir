@@ -1,0 +1,10 @@
+<!DOCTYPE html><html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>VERB Admin</title>
+<link rel="stylesheet" href="../css/style.css">
+<style>body{padding:1rem clamp(1rem,4vw,3rem)}.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}.tabs button{background:none;color:var(--text);border:1px solid var(--line);border-radius:99px;padding:.45rem 1rem;cursor:pointer;font:500 .9rem var(--body)}.tabs .on{background:var(--accent);color:#101010;border-color:var(--accent)}
+.it{background:var(--bg2);border:1px solid var(--line);border-radius:var(--r);padding:1rem;margin:0 0 1rem;display:grid;gap:.6rem}.it label{display:grid;gap:.2rem;font-size:.85rem;color:var(--mute)}
+input[type=text],input[type=email],input[type=password],textarea,select{width:100%;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:.55rem;font:inherit}textarea{min-height:80px}
+.bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}.bar .btn{padding:.4rem 1rem;font-size:.85rem}.msg{color:var(--accent);min-height:1.5em}#login{max-width:360px;margin:15vh auto;display:grid;gap:.8rem}.thumb{max-height:70px;border-radius:6px}</style></head><body>
+<form id="login"><h1>VERB Admin</h1><input type="email" id="em" placeholder="Admin email" required autocomplete="username"><input type="password" id="pw" placeholder="Password" required autocomplete="current-password"><button class="btn">Sign in</button><p class="msg" id="lmsg"></p></form>
+<div id="app" hidden><div class="bar"><h1 style="font-size:1.6rem">VERB Admin</h1><a class="btn ghost" href="../" target="_blank">View site</a><button class="btn ghost" id="out">Sign out</button></div>
+<div class="tabs" id="tabs"></div><div id="view"></div><p class="msg" id="msg" role="status"></p></div>
+<script src="../js/config.js"></script><script src="../js/admin.js"></script></body></html>

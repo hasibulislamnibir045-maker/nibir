@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VERB | Ideas Into Action. Web, App &amp; Digital Solutions by Hasibul Islam Nibir</title>
+<meta name="description" content="VERB is an independent digital studio by Hasibul Islam Nibir. Websites, apps, automation and creative digital solutions that turn ideas into action.">
+<meta property="og:title" content="VERB | Ideas Into Action.">
+<meta property="og:description" content="Independent digital studio: web development, app development, UI/UX, automation and branding.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://YOUR-DOMAIN.vercel.app/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&amp;family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Hasibul Islam Nibir","jobTitle":"Founder & Digital Solutions Developer","worksFor":{"@type":"Organization","name":"VERB"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="nav">
+  <a class="logo" href="#top" aria-label="VERB home"><svg width="30" height="26" viewBox="0 0 30 26" aria-hidden="true"><path d="M0 0h8l7 13 7-13h8L15 26z" fill="var(--accent)"/></svg>VERB</a>
+  <nav id="menu" aria-label="Main">
+    <a href="#top" class="on">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#work">Portfolio</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+  </nav>
+  <button class="icon" id="theme" aria-label="Toggle light and dark theme">◐</button>
+  <a class="btn sm" href="#contact">Let's Talk</a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="hero-copy">
+    <p class="pill"><i class="dot"></i>Independent digital studio</p>
+    <h1><span>Ideas Into</span><span class="ac">Action.</span></h1>
+    <p class="lead">I design and develop digital experiences that help ideas grow into meaningful products, platforms, and businesses.</p>
+    <div class="row">
+      <a class="btn" href="#work">Explore My Work</a>
+      <a class="btn ghost" href="#contact">Let's Work Together</a>
+    </div>
+    <p class="avail"><i class="dot g"></i>Available for new projects</p>
+  </div>
+  <figure class="hero-art">
+    <div class="vmark" aria-hidden="true"></div>
+    <img src="assets/images/founder.jpg" alt="Hasibul Islam Nibir, founder of VERB" width="520" height="620" onerror="this.style.display='none'">
+    <figcaption><em>Hasibul Islam Nibir</em>Founder &amp; Digital Solutions Developer at VERB.</figcaption>
+  </figure>
+</section>
+
+<section class="sec intro" id="about">
+  <div class="portrait"><img src="assets/images/profile.jpg" alt="Portrait of Hasibul Islam Nibir" loading="lazy" onerror="this.parentNode.classList.add('empty')"></div>
+  <div>
+    <h2>Building digital experiences that matter.</h2>
+    <p>I'm Hasibul Islam Nibir, a digital solutions developer passionate about transforming ideas into practical digital products.</p>
+    <p>From websites and applications to automation systems and creative digital solutions, I focus on building experiences that solve real problems.</p>
+    <a class="btn ghost" href="#about">About Me</a>
+  </div>
+</section>
+
+<section class="sec" id="services">
+  <h2>What I can do for you.</h2>
+  <div class="grid3" id="serviceGrid"></div>
+</section>
+
+<section class="sec" id="work">
+  <div class="head"><div><h2>Selected works.</h2><p class="muted">A collection of digital products, platforms, and solutions I've worked on.</p></div>
+  <div class="filters" id="filters" role="group" aria-label="Filter projects"></div></div>
+  <div class="projects" id="projects" aria-live="polite"></div>
+</section>
+
+<section class="sec" id="skills">
+  <h2>Tools behind the work.</h2>
+  <p class="muted">Pick a tool to see which projects used it. Only tools listed in a project's data appear as used.</p>
+  <div class="chips" id="chips"></div>
+  <p class="skillout" id="skillout" aria-live="polite">Select a tool above.</p>
+</section>
+
+<section class="sec" id="testimonials" hidden><h2>Words from people I've worked with.</h2><div class="grid3" id="tgrid"></div></section>
+
+<section class="sec" id="process">
+  <h2>From idea to reality.</h2>
+  <ol class="steps">
+    <li><b>Discover</b>Understand the problem and requirements.</li>
+    <li><b>Strategize</b>Plan the structure, features, and technology.</li>
+    <li><b>Design</b>Create the user experience and interface.</li>
+    <li><b>Develop</b>Build, integrate, and test the solution.</li>
+    <li><b>Launch</b>Deploy and deliver the final product.</li>
+  </ol>
+</section>
+
+<section class="cta" id="contact"><h2>Have an idea?<br>Let's make it happen.</h2><p>Have a project in mind? Tell me about it and I'll reply by email.</p>
+<form id="inq" class="inq"><input name="name" placeholder="Full name" required><input name="email" type="email" placeholder="Email address" required>
+<select name="type" aria-label="Project type"><option>Website</option><option>App</option><option>UI/UX design</option><option>Automation</option><option>E-commerce</option><option>Branding</option><option>Other</option></select>
+<select name="budget" aria-label="Budget (optional)"><option value="">Budget (optional)</option><option>Under $500</option><option>$500 - $1,500</option><option>$1,500+</option></select>
+<textarea name="message" placeholder="Project description and timeline" required minlength="10"></textarea><button class="btn">Start a Project</button><p id="inqmsg" role="status"></p></form></section>
+</main>
+
+<footer class="foot">
+  <div><a class="logo" href="#top">VERB</a><p class="muted">Ideas Into Action.</p></div>
+  <p id="social" class="small"></p>
+  <nav aria-label="Footer"><a href="#about">About</a><a href="#services">Services</a><a href="#work">Portfolio</a><a href="#contact">Contact</a></nav>
+  <p class="muted small">&copy; <span id="year"></span> VERB. All rights reserved.</p>
+</footer>
+
+<dialog id="modal" aria-labelledby="mTitle"><button class="icon close" id="mClose" aria-label="Close">✕</button><div id="mBody"></div></dialog>
+<script src="js/config.js"></script><script src="js/data.js"></script><script src="js/main.js"></script>
+</body>
+</html>

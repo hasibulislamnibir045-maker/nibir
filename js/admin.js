@@ -8,8 +8,8 @@ projects:[['title','Title'],['category','Category'],['status','Status','sel'],['
 testimonials:[['name','Name'],['role','Role / company'],['text','Testimonial (genuine only)','area']]};
 const OBJ=['profile','settings'],ST=['Draft','Planned','In progress','Completed'];let S={},D={},tab='profile';
 const say=m=>$('#msg').textContent=m;
-async function load(){const d=await(await fetch('../data/projects.json')).json();D={services:d.services.map(s=>({...s,on:true})),projects:d.projects,settings:{stack:d.stack,available:true,showTestimonials:false},profile:{},testimonials:[]};
- const r=await fetch(C.url+'/rest/v1/site_content?select=key,value',{headers:hd()});if(r.status===401){out();return}
+async function load(){const d=VERB_DEFAULTS;D={services:d.services.map(s=>({...s,on:true})),projects:d.projects,settings:{stack:d.stack,available:true,showTestimonials:false},profile:{},testimonials:[]};
+ let r;try{r=await fetch(C.url+'/rest/v1/site_content?select=key,value',{headers:hd()})}catch(_){$('#lmsg').textContent='Cannot reach Supabase. Check js/config.js URL.';return}if(r.status===401){out();return}
  S={...D};(await r.json()).forEach(x=>S[x.key]=x.value);$('#login').hidden=true;$('#app').hidden=false;
  $('#tabs').innerHTML=[...Object.keys(F),'inquiries'].map(k=>`<button data-t="${k}">${k[0].toUpperCase()+k.slice(1)}</button>`).join('');show('profile')}
 function field(k,l,t,v,i){const a=`data-i="${i}" data-k="${k}"`;
@@ -38,7 +38,7 @@ document.addEventListener('click',async ev=>{const b=ev.target.closest('button')
  if(a==='del'&&confirm('Delete this item?')){L.splice(i,1);show(tab)}
  if(a==='up'&&i>0){[L[i-1],L[i]]=[L[i],L[i-1]];show(tab)}if(a==='dn'&&i<L.length-1){[L[i+1],L[i]]=[L[i],L[i+1]];show(tab)}
  if(a==='save')put(tab)});
-$('#login').onsubmit=async ev=>{ev.preventDefault();const r=await fetch(C.url+'/auth/v1/token?grant_type=password',{method:'POST',headers:{apikey:C.key,'Content-Type':'application/json'},body:JSON.stringify({email:$('#em').value,password:$('#pw').value})});
- if(!r.ok){$('#lmsg').textContent='Wrong email or password.';return}tok=(await r.json()).access_token;try{sessionStorage.setItem('vt',tok)}catch(_){}load()};
+$('#login').onsubmit=async ev=>{ev.preventDefault();const lm=$('#lmsg');if(C.url.includes('YOUR')||C.key.includes('YOUR')){lm.textContent='Admin is not connected yet. Put your Supabase URL and anon key in js/config.js first.';return}let r;try{r=await fetch(C.url+'/auth/v1/token?grant_type=password',{method:'POST',headers:{apikey:C.key,'Content-Type':'application/json'},body:JSON.stringify({email:$('#em').value,password:$('#pw').value})})}catch(_){lm.textContent='Cannot reach Supabase. Check the URL in js/config.js and your internet.';return}
+ const j=await r.json().catch(()=>({}));if(!r.ok){const m=(j.error_description||j.msg||j.message||'').toLowerCase();lm.textContent=m.includes('not confirmed')?'Email not confirmed. In Supabase > Authentication > Users, confirm this user.':m.includes('api key')||r.status===401?'Invalid anon key. Check js/config.js.':m.includes('invalid login')?'Wrong email or password.':'Login failed: '+(j.error_description||j.msg||j.message||r.status);return}tok=j.access_token;try{sessionStorage.setItem('vt',tok)}catch(_){}load()};
 function out(){tok=null;try{sessionStorage.removeItem('vt')}catch(_){}location.reload()}$('#out').onclick=out;
 if(tok)load()})();

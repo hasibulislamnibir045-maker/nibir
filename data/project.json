@@ -1,0 +1,19 @@
+{
+  "projects": [
+    {"id":"rajendra-students-hub","title":"Rajendra Students Hub","category":"Education","status":"Draft","cover":"","short":"Add a short description.","problem":"","solution":"","features":[],"tech":["HTML5","CSS3","JavaScript"],"live":"","featured":true},
+    {"id":"physio-care-bd","title":"Physio Care BD","category":"Healthcare","status":"Draft","cover":"","short":"Website for a physiotherapy centre with appointment booking.","problem":"","solution":"","features":[],"tech":["JavaScript","Google Apps Script","Blogger"],"live":"","featured":true},
+    {"id":"poltons-academy","title":"Polton's Academy","category":"Education","status":"Draft","cover":"","short":"Add a short description.","problem":"","solution":"","features":[],"tech":[],"live":"","featured":true},
+    {"id":"rukaiya-centre","title":"Rukaiya Centre","category":"Healthcare","status":"Draft","cover":"","short":"Add a short description.","problem":"","solution":"","features":[],"tech":[],"live":"","featured":false},
+    {"id":"cfob","title":"CFOB Voluntary Organization","category":"Community Platforms","status":"Draft","cover":"","short":"Website for a voluntary organisation.","problem":"","solution":"","features":[],"tech":["HTML5","CSS3","JavaScript","Blogger"],"live":"","featured":false},
+    {"id":"mahamilon-mela-2026","title":"Mahamilon Mela 2026","category":"Community Platforms","status":"Draft","cover":"","short":"Family reunion site with a downloadable invitation card.","problem":"","solution":"","features":[],"tech":["JavaScript","Canvas","Blogger"],"live":"","featured":false}
+  ],
+  "services": [
+    {"t":"Web Development","d":"Business websites, portfolios, educational platforms, news portals, and custom web applications."},
+    {"t":"App Development","d":"Modern Android and web applications with user-friendly interfaces and practical functionality."},
+    {"t":"UI/UX Design","d":"Clean, intuitive, and user-focused interface design."},
+    {"t":"Business Automation","d":"Google Apps Script, workflow automation, dashboard systems, and operational solutions."},
+    {"t":"E-commerce Solutions","d":"Online stores, product management, order systems, and business websites."},
+    {"t":"Creative & Branding","d":"Logo design, visual identity, social media graphics, and digital creative work."}
+  ],
+  "stack": ["HTML5","CSS3","JavaScript","React","Supabase","Firebase","GitHub","Vercel","Google Apps Script","REST APIs","AI Integration"]
+}
